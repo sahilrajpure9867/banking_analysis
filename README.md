@@ -561,11 +561,10 @@ The solution provides business stakeholders with interactive dashboards, custome
 
 📖 Data Storytelling
 
-📧 **Email:** your.email@example.com
+📧 **Email:** rajpuresahil9867@gmail.com
 
-💼 **LinkedIn:** https://linkedin.com/in/yourprofile
+💼 **LinkedIn:** https://www.linkedin.com/feed/
 
-🌐 **GitHub:** https://github.com/yourusername
 
 ---
 
